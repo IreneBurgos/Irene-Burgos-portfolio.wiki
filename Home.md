@@ -32,7 +32,7 @@ Here is my table:
 
 <div align="left">
  <a href="https://www.youtube.com/watch?v=3qCbUl-AH7A">
-  <img src="https://i.ytimg.com/vi/3qCbUl-AH7A/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCTG2Qg2O_seHBF6W4qjc1amXXNhA" style="width:100%">
+  <img src="https://i.ytimg.com/vi/3qCbUl-AH7A/hqdefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAMnpwTR1sZaO9MEfYchr8TLtN9LA" style="width:100%">
 </a>
 
 ##### Contact Me
