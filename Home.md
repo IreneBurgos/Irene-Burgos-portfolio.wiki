@@ -20,9 +20,12 @@ Here is my table:
 
 ### Heading 3
 
-[Irene's e-mail](mailto:i.pedrera@icloud.com)
+[Irene Burgos Substack's Logo](https://github.com/IreneBurgos/Irene-Burgos-portfolio/tree/main)
+/Spanish RoastLogo.png
 
 #### Heading 4
+
+[Irene's e-mail](mailto:i.pedrera@icloud.com)
 
 ##### Heading 5
 
