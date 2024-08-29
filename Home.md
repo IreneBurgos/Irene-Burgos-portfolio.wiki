@@ -1,8 +1,14 @@
-# Heading 1
+# Table of Contents
+1. [Presentation](#presentation)
+2. [My Tables](my-tables)
+3. [Irene Burgos Substack's Logo](#irene-burgos-substacks-logo)
+4. [Contact Me](#contact-me)
 
-Here is my text.
+# Presentation
 
-## Heading 2
+Welcome to the Irene Burgos portfolio's wiki!
+
+## My Tables
 
 Here is my table:
 
@@ -11,21 +17,24 @@ Here is my table:
 | col1 text | col2 text | col3text |
 
 
-
 | Information type | Description |
 --- | ---
 | Concept | Use it to provide conceptual information, answering the question "What is this?" |
 | Task| Use it to provide instructional information, answering the question "How to do this?" |
 | Reference |Use it to provide additional information, such as a table with reference values, or additional information |
 
-### Heading 3
+### Irene Burgos Substack's Logo
 
 ![Irene Burgos Substack's Logo](https://github.com/IreneBurgos/Irene-Burgos-portfolio/blob/main/Spanish%20RoastLogo.png)
 
-#### Heading 4
+#### Irene Burgos Music Preferences
+
+<div align="left">
+ <a href="https://www.youtube.com/watch?v=3qCbUl-AH7A">
+  <img src="https://i.ytimg.com/vi/3qCbUl-AH7A/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCTG2Qg2O_seHBF6W4qjc1amXXNhA" style="width:100%">
+</a>
+
+##### Contact Me
 
 [Irene's e-mail](mailto:i.pedrera@icloud.com)
 
-##### Heading 5
-
-Welcome to the Irene-Burgos-portfolio wiki!
