@@ -20,8 +20,7 @@ Here is my table:
 
 ### Heading 3
 
-[Irene Burgos Substack's Logo](https://github.com/IreneBurgos/Irene-Burgos-portfolio/tree/main)
-/Spanish RoastLogo.png
+![Irene Burgos Substack's Logo](https://github.com/IreneBurgos/Irene-Burgos-portfolio/blob/main/Spanish%20RoastLogo.png)
 
 #### Heading 4
 
