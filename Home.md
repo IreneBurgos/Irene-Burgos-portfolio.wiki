@@ -2,7 +2,8 @@
 1. [Presentation](#presentation)
 2. [My Tables](my-tables)
 3. [Irene Burgos Substack's Logo](#irene-burgos-substacks-logo)
-4. [Contact Me](#contact-me)
+4. [Irene Burgos Music Preferences](#irene-burgos-music-preferences)
+5. [Contact Me](#contact-me)
 
 # Presentation
 
